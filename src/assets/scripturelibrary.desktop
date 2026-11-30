@@ -1,0 +1,11 @@
+[Desktop Entry]
+#Author: FR-4 <frivera4@byu.edu>
+#License: GPL-3.0
+Type=Application
+Name=Scripture Library
+Comment=Scripture Library navigate and read Gospel Library content
+Exec=scripturelibrary
+Icon=scripturelibrary
+Terminal=false
+Categories=Education;Literature;Qt;
+StartupWMClass=Scripture Library

@@ -1,0 +1,104 @@
+/* Author: FR-4 <frivera4@byu.edu> */
+/* License: GPL-3.0 */
+
+/*
+ * Palette-aware stylesheet for Scripture Library Qt.
+ * Fully inherits Qt-based desktop system theming, including:
+ * - Light and Dark modes
+ * - System color palette (base, window, text, highlight)
+ * - User-configured desktop fonts
+ */
+
+/* Scroll Area */
+QScrollArea {
+    border: none;
+    background-color: transparent;
+}
+
+/* Breadcrumb Navigation */
+QPushButton#BreadcrumbBtn {
+    background-color: transparent;
+    border: none;
+    color: palette(link);
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+QPushButton#BreadcrumbBtn:hover {
+    text-decoration: underline;
+    background-color: palette(alternate-base);
+}
+QLabel#BreadcrumbSep {
+    color: palette(mid);
+    font-size: 14px;
+    font-weight: bold;
+    padding: 0 2px;
+}
+
+/* Card Grid Tiles */
+QFrame#ItemCard {
+    background-color: palette(base);
+    border: 1px solid palette(mid);
+    border-radius: 8px;
+}
+QFrame#ItemCard:hover {
+    border: 1.5px solid palette(highlight);
+    background-color: palette(alternate-base);
+}
+
+QLabel#CardImage {
+    background-color: transparent;
+    border-radius: 6px;
+}
+
+QLabel#CardTitle {
+    color: palette(text);
+    font-weight: 600;
+    font-size: 12px;
+}
+
+/* List View */
+QListWidget#ContentList {
+    background-color: palette(base);
+    border: 1px solid palette(mid);
+    border-radius: 6px;
+    padding: 4px;
+}
+QListWidget#ContentList::item {
+    height: 48px;
+    border-radius: 4px;
+    padding-left: 8px;
+    padding-right: 8px;
+    margin: 1px 0;
+    color: palette(text);
+}
+QListWidget#ContentList::item:hover {
+    background-color: palette(alternate-base);
+}
+QListWidget#ContentList::item:selected {
+    background-color: palette(highlight);
+    color: palette(highlighted-text);
+}
+/* Reader Side Navigation Arrows */
+QToolButton#ReaderNavBtn {
+    background-color: palette(base);
+    border: 1px solid palette(mid);
+    border-radius: 8px;
+    min-width: 40px;
+    max-width: 48px;
+    qproperty-iconSize: 24px 24px;
+    padding: 10px 4px;
+    color: palette(text);
+}
+QToolButton#ReaderNavBtn:hover {
+    background-color: palette(alternate-base);
+    border: 1.5px solid palette(highlight);
+}
+QToolButton#ReaderNavBtn:pressed {
+    background-color: palette(midlight);
+}
+QToolButton#ReaderNavBtn:disabled {
+    background-color: transparent;
+    border: 1px dashed palette(midlight);
+    color: palette(disabled-text);
+}

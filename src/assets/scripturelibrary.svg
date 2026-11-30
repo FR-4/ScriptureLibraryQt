@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--
+Author: FR-4 <frivera4@byu.edu>
+License: GPL-3.0
+-->
+
+<svg
+   viewBox="0 0 128 128"
+   width="128"
+   height="128"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="scripturelibrary.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview2"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="5.6539532"
+     inkscape:cx="61.372988"
+     inkscape:cy="63.760698"
+     inkscape:window-width="1850"
+     inkscape:window-height="1006"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" />
+  <defs
+     id="defs2">
+    <linearGradient
+       id="grad"
+       x1="0.20116374"
+       y1="-0.14085636"
+       x2="0.79883617"
+       y2="1.1408564">
+      <stop
+         offset="0"
+         stop-color="#1f6feb"
+         id="stop1"
+         style="stop-color:#2c7df1;stop-opacity:1;" />
+      <stop
+         offset="1"
+         stop-color="#238636"
+         id="stop2"
+         style="stop-color:#254161;stop-opacity:1;" />
+    </linearGradient>
+  </defs>
+  <rect
+     width="128"
+     height="128"
+     rx="28"
+     fill="url(#grad)"
+     id="rect2" />
+  <path
+     d="m 33.115665,38 c 0,0 14,-4 30,4 0,0 0.08193,50.1359 0,50 -16,-8 -30,-4 -30,-4 z"
+     fill="#ffffff"
+     fill-opacity="0.95"
+     id="path2"
+     sodipodi:nodetypes="ccccc" />
+  <path
+     d="m 94.884335,38 c 0,0 -14,-4 -30,4 0,0 -0.08193,50.1359 0,50 16,-8 30,-4 30,-4 z"
+     fill="#ffffff"
+     fill-opacity="0.95"
+     id="path2-6"
+     sodipodi:nodetypes="ccccc" />
+</svg>
